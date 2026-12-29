@@ -8,7 +8,7 @@
             {{ $project->name }} {{ $currentVersion['version'] }} is the current version.
             <a
                 href="{{ $currentVersion['url'] }}"
-                class="text-primary-700 dark:text-primary-400 underline underline-offset-4"
+                class="text-primary-700 underline underline-offset-4 dark:text-primary-400"
                 >View {{ $currentVersion['version'] }} documentation</a
             >.
         </p>

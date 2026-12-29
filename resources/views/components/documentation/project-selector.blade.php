@@ -1,7 +1,7 @@
 @props(['project', 'projects'])
 
 <details data-dismissible class="group/projects relative">
-    <summary class="hover:text-primary-700 dark:hover:text-primary-400 flex cursor-pointer list-none items-center gap-1.5 font-semibold marker:hidden">
+    <summary class="flex cursor-pointer list-none items-center gap-1.5 font-semibold marker:hidden hover:text-primary-700 dark:hover:text-primary-400">
         {{ $project->name }}
 
         <svg class="h-3.5 w-3.5 shrink-0 text-gray-500 transition-transform group-open/projects:rotate-180 dark:text-gray-600" viewBox="0 0 12 12" fill="none" aria-hidden="true">
