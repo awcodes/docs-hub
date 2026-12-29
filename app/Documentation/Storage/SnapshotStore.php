@@ -197,10 +197,10 @@ final readonly class SnapshotStore
     {
         $prefix = $this->versionPath($version);
 
-        return array_values(array_map(
+        return array_map(
             basename(...),
             $this->disk()->directories($prefix),
-        ));
+        );
     }
 
     public function delete(ProjectVersion $version, string $commit): void
